@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 2026-12-03 23:30</title>
+<style>
+body{max-width:760px;margin:0 auto;padding:16px;font-family:-apple-system,"PingFang SC",sans-serif;color:#222;line-height:1.7}
+h1{font-size:1.4rem;border-bottom:2px solid #4a7dff;padding-bottom:8px}
+h2{font-size:1.1rem;color:#4a7dff;margin-top:28px}
+.item{margin:14px 0;padding:12px;border-radius:10px;background:#f7f8fa}
+.item .t{font-weight:600}.item .t a{color:#222;text-decoration:none}
+.item .s{font-size:.92rem;color:#555;margin-top:4px}.item .r{font-size:.85rem;color:#4a7dff;margin-top:4px}
+.meta{color:#999;font-size:.85rem}.badge{display:inline-block;background:#4a7dff;color:#fff;border-radius:6px;padding:1px 8px;font-size:.75rem;margin-right:6px}
+footer{margin-top:32px;color:#bbb;font-size:.8rem;text-align:center}
+</style></head><body>
+<h1>📡 AI 日报 2026-12-03 23:30</h1>
+<p class="meta">12-02 23:30 ~ 12-03 23:30 ｜ 共 6 条 ｜ <a href="index.html">历史日报</a></p>
+
+<h2>Agent <span class="meta">(4)</span></h2>
+
+<div class="item">
+  <div class="t"><a href="https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/">Agent 运行框架需要 eBPF</a></div>
+  <div class="s">文章讨论 Agent harness（智能体运行框架）为何需要引入 eBPF 技术，用于对 Agent 的运行时行为进行可观测与安全管控，弥补传统日志与沙箱手段的不足。</div>
+  <div class="r">💡 Agent 基础设施层的可观测与安全新思路，对构建生产级 Agent 有参考价值。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.04357v1">让电脑操作智能体真正“看屏幕”的接地策略学习</a></div>
+  <div class="s">研究指出电脑操作智能体（CUA）常凭指令和动作历史预测下一步，而不真正读取当前屏幕，根源是模仿学习。作者提出 Grounded Policy Learning，强制智能体基于屏幕内容决策，提升长程桌面操作可靠性。</div>
+  <div class="r">💡 直击 GUI Agent 落地痛点，对做电脑操作类 Agent 的开发者有直接参考价值。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.04274v1">多Agent交接中哪些设计能守住约束：8000次预注册实验</a></div>
+  <div class="s">研究用7层预注册实验、8000多个工作流和9个模型，测试多Agent并行拆分任务时哪些交接设计能保住跨子任务的约束（如“延迟可以、换包装不行”）。对比了子Agent看完整请求还是简报、返回摘要还是结构化记录、合并者是否重读请求等变量。</div>
+  <div class="r">💡 多Agent编排的可靠性实证，对设计Agent工作流有直接参考价值。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.04118v1">IBM 推出 Agent 轨迹对比诊断工具</a></div>
+  <div class="s">IBM AgMentor 提出对比分析能力：将成功运行视为示范，逐组件对比失败运行，定位最早出现的行为差异而非后续症状。可帮助开发者诊断 Agent 从大模型迁移到小模型后的性能下降问题。</div>
+  <div class="r">💡 Agent 可观测性与调试是落地痛点，轨迹对比定位根因思路实用。</div>
+</div>
+
+
+<h2>开发赋能 <span class="meta">(2)</span></h2>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.04234v1">局部正确、全局错误：Agent 构建系统中人类必须捕获的缺陷</a></div>
+  <div class="s">研究追踪一个已部署系统中 Agent 编写的代码与后续人工修正，识别出 57 次 Agent 提交中的 95 个缺陷。许多缺陷属于现有函数级错误分类之外的类型，如事实来源不一致、变更传播不完整，且仅少数被自动化测试捕获。</div>
+  <div class="r">💡 揭示 AI 编码 Agent 的测试盲区，对代码生成与自动化测试实践有直接参考价值。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://openai.com/business/customer-stories/momentic">Momentic 推出随产品变化自适应的 AI 软件测试</a></div>
+  <div class="s">Momentic 利用 GPT-6.2 Sol 与 GPT-6 Luna 驱动 Agent，自动测试工作流、排查应用缺陷并诊断失败原因，让工程师专注于开发。</div>
+  <div class="r">💡 AI 自动化测试直接赋能开发流程，值得关注其落地效果。</div>
+</div>
+
+
+<footer>由 ai-digest 自动生成</footer>
+</body></html>
