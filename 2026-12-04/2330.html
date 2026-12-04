@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 2026-12-04 23:30</title>
+<style>
+body{max-width:760px;margin:0 auto;padding:16px;font-family:-apple-system,"PingFang SC",sans-serif;color:#222;line-height:1.7}
+h1{font-size:1.4rem;border-bottom:2px solid #4a7dff;padding-bottom:8px}
+h2{font-size:1.1rem;color:#4a7dff;margin-top:28px}
+.item{margin:14px 0;padding:12px;border-radius:10px;background:#f7f8fa}
+.item .t{font-weight:600}.item .t a{color:#222;text-decoration:none}
+.item .s{font-size:.92rem;color:#555;margin-top:4px}.item .r{font-size:.85rem;color:#4a7dff;margin-top:4px}
+.meta{color:#999;font-size:.85rem}.badge{display:inline-block;background:#4a7dff;color:#fff;border-radius:6px;padding:1px 8px;font-size:.75rem;margin-right:6px}
+footer{margin-top:32px;color:#bbb;font-size:.8rem;text-align:center}
+</style></head><body>
+<h1>📡 AI 日报 2026-12-04 23:30</h1>
+<p class="meta">12-03 23:30 ~ 12-04 23:30 ｜ 共 13 条 ｜ <a href="index.html">历史日报</a></p>
+
+<h2>大模型 <span class="meta">(5)</span></h2>
+
+<div class="item">
+  <div class="t"><span class="badge">精选</span><a href="https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090">748B DeepSeek-v4.1-Flash 单卡 RTX 4090 运行</a></div>
+  <div class="s">有人展示了在单张 RTX 4090 上运行未经修改的 748B 参数 DeepSeek-v4.1-Flash 模型，通过磁盘卸载与 MoE 稀疏激活实现。若属实，将大幅降低超大模型的本地部署门槛。</div>
+  <div class="r">💡 超大 MoE 模型单卡本地运行，对开发者的部署与推理优化有直接参考价值。</div>
+</div>
+
+<div class="item">
+  <div class="t"><span class="badge">精选</span><a href="https://github.com/MiniMax-AI/MiniMax-M4">MiniMax-M4：原生多模态开源 MoE 模型</a></div>
+  <div class="s">MiniMax 发布 M4，采用原生多模态架构的混合专家（MoE）模型，并开放权重。作为国产大模型新版本，其多模态与开源属性值得关注。</div>
+  <div class="r">💡 国产大模型新版本发布且开放权重，属用户重点关注方向。</div>
+</div>
+
+<div class="item">
+  <div class="t"><span class="badge">精选</span><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen4-35B-A3B 模型发布</a></div>
+  <div class="s">阿里 Qwen 系列新模型 Qwen4-35B-A3B 曝光，采用 MoE 架构，总参数 35B、激活约 3B，属于 Qwen4 代际更新。</div>
+  <div class="r">💡 Qwen 新版本发布，MoE 小激活参数对本地部署与开发落地价值高。</div>
+</div>
+
+<div class="item">
+  <div class="t"><span class="badge">精选</span><a href="https://artificialanalysis.ai/models/qwen4-35b-a3b">Qwen4 35B A3B 现身 Artificial Analysis</a></div>
+  <div class="s">Artificial Analysis 收录了 Qwen4 35B A3B 模型条目，从命名看为总参 35B、激活约 3B 的 MoE 架构。目前仅有条目信息，具体能力与评测数据待官方发布确认。</div>
+  <div class="r">💡 Qwen 新版本动态，MoE 小激活架构对本地部署与开发落地有参考价值。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html">开源权重模型落后多少？</a></div>
+  <div class="s">文章对比开源权重模型与闭源前沿模型的能力差距，梳理当前开源模型在各类基准上的表现与追赶进度。</div>
+  <div class="r">💡 开源与闭源模型差距是选型关键参考，值得关注</div>
+</div>
+
+
+<h2>开发赋能 <span class="meta">(3)</span></h2>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.05399v1">代码评审模型在公开测试之外还能带来什么？</a></div>
+  <div class="s">研究在固定候选池下仅更换选择器，用隐藏测试评估代码生成中的候选挑选。1450 道 Codeforces 及竞赛题显示，DeepSeek 作为评审可将接受率从约 74% 提升，说明 LLM 评审在公开测试之外有额外价值。</div>
+  <div class="r">💡 揭示 LLM 评审对代码生成候选筛选的实际增益，对代码生成评测与落地有参考价值。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.06015v1">CADAgentBench：机械工程端到端工作流的Agent基准</a></div>
+  <div class="s">提出CADAgentBench，用于评测LLM Agent完成机械零件开发全流程，涵盖读图、CAD建模与物理仿真。任务分闭式重建与开放式结构优化，提供带3D渲染和求解器的交互沙盒。</div>
+  <div class="r">💡 面向工程领域Agent的端到端评测基准，对Agent落地与评测方向有参考价值。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.05893v1">Agent 生成代码通过全部测试仍可能出错</a></div>
+  <div class="s">研究分析 15 个编码 Agent 为 7 个精确优化任务生成的程序，它们全部通过隐藏测试并获满分，但在合法输入上仍存在错误。作者用证明、穷举 oracle 或模拟器独立验证了每个错误，揭示测试通过不等于代码正确。</div>
+  <div class="r">💡 对代码生成评测与 Agent 可靠性有直接警示，值得开发者关注。</div>
+</div>
+
+
+<h2>Agent <span class="meta">(4)</span></h2>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.06122v1">Drift Monitor：廉价Agent跑偏时才调用更强模型</a></div>
+  <div class="s">针对廉价Agent易偏离用户需求的问题，微调3.35B开源模型从外部读取Agent会话，输出0-100漂移分数，超阈值才调用更强模型审查，避免全程监控的高成本。</div>
+  <div class="r">💡 低成本Agent监控与按需升级思路，对Agent落地有直接参考价值</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.06002v1">RLVR让Agent任务表现更好，但推理未必更可靠</a></div>
+  <div class="s">研究系统评估了可验证奖励强化学习（RLVR）训练的交互式Agent的推理轨迹，发现任务成功率提升并不代表其可见推理更可靠，多轮交互中Agent对过程记录的维持质量值得警惕，尤其当轨迹用于人工审核时。</div>
+  <div class="r">💡 揭示RLVR训练Agent的推理可靠性盲区，对Agent评测与可审计性有直接参考价值。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.05953v1">TraceMetis：让Agent长任务运行可被理解</a></div>
+  <div class="s">针对Agent执行数百步长任务后难以审查的问题，提出“Agent可理解性”概念，并给出TraceMetis方法，从运行轨迹中还原子目标、失败尝试与策略变更，帮助审阅者理解Agent行为。</div>
+  <div class="r">💡 长任务Agent的可解释与审查是落地关键，对开发调试有直接价值。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.06319v1">让模型学会从经验中提炼可复用知识</a></div>
+  <div class="s">研究提出让语言模型把过往任务轨迹转化为可复用的自由文本经验知识，以提升后续任务表现。作者指出仅靠记忆框架和工作流不够，模型常记录任务细节而无法抽象出通用规则，因此提出从后续任务结果中学习记忆更新策略。</div>
+  <div class="r">💡 直击 Agent 记忆与经验积累的核心痛点，对长任务与工作流设计有参考价值。</div>
+</div>
+
+
+<h2>Skill与MCP <span class="meta">(1)</span></h2>
+
+<div class="item">
+  <div class="t"><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">UI/UX Pro Max Skill：为多平台专业界面设计提供设计智能</a></div>
+  <div class="s">一个面向多平台专业 UI/UX 构建的 AI Skill，为 AI 编码工具注入设计智能，帮助生成更规范的界面方案。属于 Claude Skills 生态中的设计类能力扩展。</div>
+  <div class="r">💡 Skill 生态新项目，对用 AI 做前端/界面开发有直接帮助</div>
+</div>
+
+
+<footer>由 ai-digest 自动生成</footer>
+</body></html>
