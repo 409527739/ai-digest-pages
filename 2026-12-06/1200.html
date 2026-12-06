@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 2026-12-06 12:00</title>
+<style>
+body{max-width:760px;margin:0 auto;padding:16px;font-family:-apple-system,"PingFang SC",sans-serif;color:#222;line-height:1.7}
+h1{font-size:1.4rem;border-bottom:2px solid #4a7dff;padding-bottom:8px}
+h2{font-size:1.1rem;color:#4a7dff;margin-top:28px}
+.item{margin:14px 0;padding:12px;border-radius:10px;background:#f7f8fa}
+.item .t{font-weight:600}.item .t a{color:#222;text-decoration:none}
+.item .s{font-size:.92rem;color:#555;margin-top:4px}.item .r{font-size:.85rem;color:#4a7dff;margin-top:4px}
+.meta{color:#999;font-size:.85rem}.badge{display:inline-block;background:#4a7dff;color:#fff;border-radius:6px;padding:1px 8px;font-size:.75rem;margin-right:6px}
+footer{margin-top:32px;color:#bbb;font-size:.8rem;text-align:center}
+</style></head><body>
+<h1>📡 AI 日报 2026-12-06 12:00</h1>
+<p class="meta">11-29 12:00 ~ 12-06 12:00 ｜ 共 16 条 ｜ <a href="index.html">历史日报</a></p>
+
+<h2>大模型 <span class="meta">(6)</span></h2>
+
+<div class="item">
+  <div class="t"><span class="badge">精选</span><a href="https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090">748B DeepSeek-v4.1-Flash 单卡 RTX 4090 运行</a></div>
+  <div class="s">有人展示了在单张 RTX 4090 上运行未经修改的 748B 参数 DeepSeek-v4.1-Flash 模型，通过磁盘卸载与 MoE 稀疏激活实现。若属实，将大幅降低超大模型的本地部署门槛。</div>
+  <div class="r">💡 超大 MoE 模型单卡本地运行，对开发者的部署与推理优化有直接参考价值。</div>
+</div>
+
+<div class="item">
+  <div class="t"><span class="badge">精选</span><a href="https://github.com/MiniMax-AI/MiniMax-M4">MiniMax-M4：原生多模态开源 MoE 模型</a></div>
+  <div class="s">MiniMax 发布 M4，采用原生多模态架构的混合专家（MoE）模型，并开放权重。作为国产大模型新版本，其多模态与开源属性值得关注。</div>
+  <div class="r">💡 国产大模型新版本发布且开放权重，属用户重点关注方向。</div>
+</div>
+
+<div class="item">
+  <div class="t"><span class="badge">精选</span><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen4-35B-A3B 模型发布</a></div>
+  <div class="s">阿里 Qwen 系列新模型 Qwen4-35B-A3B 曝光，采用 MoE 架构，总参数 35B、激活约 3B，属于 Qwen4 代际更新。</div>
+  <div class="r">💡 Qwen 新版本发布，MoE 小激活参数对本地部署与开发落地价值高。</div>
+</div>
+
+<div class="item">
+  <div class="t"><span class="badge">精选</span><a href="https://artificialanalysis.ai/models/qwen4-35b-a3b">Qwen4 35B A3B 现身 Artificial Analysis</a></div>
+  <div class="s">Artificial Analysis 收录了 Qwen4 35B A3B 模型条目，从命名看为总参 35B、激活约 3B 的 MoE 架构。目前仅有条目信息，具体能力与评测数据待官方发布确认。</div>
+  <div class="r">💡 Qwen 新版本动态，MoE 小激活架构对本地部署与开发落地有参考价值。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2611.39147v1">稀疏注意力LLM的平均情况下界：开源模型为何落后？</a></div>
+  <div class="s">论文指出，自DeepSeek-V3.2的DSA后，动态Top-k稀疏注意力被开源模型广泛采用以提升长上下文效率，但2026年中以来开源前沿进展明显停滞。作者构建多层动态Top-k稀疏注意力的通用模型，证明其存在根本性表征瓶颈。</div>
+  <div class="r">💡 从理论层面解释开源模型能力差距，对理解大模型架构取舍有参考价值。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://www.aboutamazon.com/amazon-ergo">亚马逊发布开源权重模型 Ergo：快速且低成本</a></div>
+  <div class="s">亚马逊推出开源权重模型 Ergo，主打推理速度快、使用成本低。官方称其在效率与成本间取得平衡，适合对延迟和开销敏感的落地场景。</div>
+  <div class="r">💡 大厂新开源权重模型，关注其能力与成本表现</div>
+</div>
+
+
+<h2>开发赋能 <span class="meta">(5)</span></h2>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2611.37957v1">MultiVerse：面向真实任务委托的可信工具调用基准</a></div>
+  <div class="s">MultiVerse 提出一个工具调用基准，模拟真实服务接口与多轮用户交互，考察 Agent 在 Hermes、OpenClaw 等 harness 下的指令遵循与行为调控能力，用于评估复杂任务委托表现。</div>
+  <div class="r">💡 工具调用与 Agent 评测新基准，对开发提效与 Agent 落地有参考价值。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2611.37942v1">PocketRL：单张 RTX 5090 即可强化学习训练 7B 模型</a></div>
+  <div class="s">PocketRL 是一个低成本、省显存的 RLVR 训练代码库，无需 CPU offload 即可在单张 RTX 5090 上训练 7B 模型、四张卡训练 27B 模型。核心做法是把每层梯度和优化器状态投影到由输入激活 QR 分解拟合的小基上，大幅降低显存占用。</div>
+  <div class="r">💡 大幅降低 RLVR 训练显存门槛，个人开发者也能本地后训练大模型。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2611.37936v1">Bench the Weights：AI Agent 能否在权重空间调试神经网络</a></div>
+  <div class="s">研究者提出 Bench the Weights 基准，测试编码 Agent 能否直接读取并编辑神经网络权重来定位缺陷。42 道题均基于公开预训练网络，覆盖 7 个领域、最大 2.3 亿参数，注入的 bug 仅涉及不超过 3% 的权重且可精确还原。</div>
+  <div class="r">💡 为 Agent 能力评测开辟权重空间调试新维度，与开发赋能方向相关。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://symphony.stavros.io">Show HN：Symphony——像管理工单一样管理沙箱编码智能体</a></div>
+  <div class="s">Symphony 是 Hacker News 上发布的开源项目，将沙箱化编码智能体按工单方式管理，可并行调度多个 agent 任务并隔离运行环境。适合关注编码智能体编排与自动化开发的开发者试用。</div>
+  <div class="r">💡 编码智能体沙箱编排新开源项目，对开发提效有直接参考价值。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2611.39246v1">Screen2Bench：从录屏自动构建可验证的电脑操作基准</a></div>
+  <div class="s">Screen2Bench 是一个以 Claude Code 插件形式实现的多智能体编排器，可从屏幕录制中重建交互环境，并自动生成带可执行验证器的评测任务，用于构建 computer-use 智能体基准，尤其适合无法直接访问专有应用的医疗等场景。</div>
+  <div class="r">💡 录屏自动生成可验证基准，为 computer-use 智能体评测提供可落地新方法</div>
+</div>
+
+
+<h2>Agent <span class="meta">(3)</span></h2>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2611.37703v1">CoT-Factory：为Agent轨迹补全缺失的推理链</a></div>
+  <div class="s">CoT-Factory 提出训练专用 CoT 合成模型，从已有交互历史与目标动作中重建推理过程，无需重放环境即可复用轨迹数据，为长程 Agent 训练提供可扩展的推理监督。</div>
+  <div class="r">💡 解决 Agent 轨迹缺推理的痛点，对 Agent 训练与数据复用有直接价值。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses">Agent Harness 可视化指南</a></div>
+  <div class="s">一篇以可视化方式讲解 Agent Harness 的指南，梳理了包裹大模型的运行框架如何组织工具调用、上下文与执行循环，帮助理解 Agent 系统的整体结构。</div>
+  <div class="r">💡 有助于理解 Agent 运行框架，对搭建和调试 Agent 有参考价值。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2611.39004v1">TAP：用尾部感知后训练让Agent安全执行真实任务</a></div>
+  <div class="s">针对Agent执行代码与文件操作时低频但不可逆的严重危害，论文指出GRPO等后训练方法优化平均奖励会忽略这类尾部风险。作者提出TAP，以用户满意度为期望效用建模，通过尾部感知后训练让Agent在长任务中兼顾成功率与安全性。</div>
+  <div class="r">💡 Agent长任务安全落地关键，对开发提效工具的风险控制有直接参考价值。</div>
+</div>
+
+
+<h2>Skill与MCP <span class="meta">(1)</span></h2>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2611.39113v1">MCP服务器修复模式、基准与Agent评估</a></div>
+  <div class="s">论文分析221个MCP服务器修复案例，归纳出10类修复组和60种动作模式，并构建修复基准评估自动化Agent的修复能力。修复通常涉及2个文件、59行代码。</div>
+  <div class="r">💡 MCP生态修复的系统性研究，对Agent自动化维护MCP Server有直接参考价值。</div>
+</div>
+
+
+<h2>本周综述 <span class="meta">(1)</span></h2>
+
+<div class="item">
+  <div class="t"><span>本周最值得关注的方向是 MoE 稀疏架构在模型规模两端的同步推进：一端是 DeepSeek-v4.1-Flash 借磁盘卸载与稀疏激活在单张 RTX 4090 上运行 748B 模型，另一端是 Qwen4-35B-A3B、MiniMax-M4 等总参数十亿、激活仅数亿的开源 MoE 新版本密集出现，共同指向超大模型本地化与高效推理的门槛下探。与之配套的是训练与评测基础设施的降本：PocketRL 通过梯度与优化器状态的低秩投影，在单张 RTX 5090 上完成 7B 模型 RLVR 训练，说明后训练环节的显存瓶颈正在被系统性拆解。Agent 侧则从“能调用工具”转向“可被严格度量与编排”，MultiVerse、Bench the Weights、Screen2Bench 分别覆盖真实服务接口委托、权重空间调试和录屏重建可验证任务，Symphony 与 Agent Harness 指南则补齐了工程编排与结构认知。值得注意的是，稀疏注意力方向出现反向信号——有论文证明多层动态 Top-k 稀疏注意力存在根本表征瓶颈，提示开源模型近期的长上下文效率路线可能面临理论天花板，后续架构选择需更谨慎。</span></div>
+  
+  
+</div>
+
+
+<footer>由 ai-digest 自动生成</footer>
+</body></html>
