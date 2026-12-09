@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 2026-12-09 23:30</title>
+<style>
+body{max-width:760px;margin:0 auto;padding:16px;font-family:-apple-system,"PingFang SC",sans-serif;color:#222;line-height:1.7}
+h1{font-size:1.4rem;border-bottom:2px solid #4a7dff;padding-bottom:8px}
+h2{font-size:1.1rem;color:#4a7dff;margin-top:28px}
+.item{margin:14px 0;padding:12px;border-radius:10px;background:#f7f8fa}
+.item .t{font-weight:600}.item .t a{color:#222;text-decoration:none}
+.item .s{font-size:.92rem;color:#555;margin-top:4px}.item .r{font-size:.85rem;color:#4a7dff;margin-top:4px}
+.meta{color:#999;font-size:.85rem}.badge{display:inline-block;background:#4a7dff;color:#fff;border-radius:6px;padding:1px 8px;font-size:.75rem;margin-right:6px}
+footer{margin-top:32px;color:#bbb;font-size:.8rem;text-align:center}
+</style></head><body>
+<h1>📡 AI 日报 2026-12-09 23:30</h1>
+<p class="meta">12-08 23:30 ~ 12-09 23:30 ｜ 共 9 条 ｜ <a href="index.html">历史日报</a></p>
+
+<h2>大模型 <span class="meta">(3)</span></h2>
+
+<div class="item">
+  <div class="t"><span class="badge">精选</span><a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges">Kimi K3.1 Pro 在新型网络靶场测试中比肩 Claude Mythos 5</a></div>
+  <div class="s">Kimi K3.1 Pro 在新型网络靶场评测中表现与 Claude Mythos 5 相当，显示国产模型在复杂任务上的能力已接近头部模型。</div>
+  <div class="r">💡 涉及 Kimi 新版本与头部模型对比评测，值得关注</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.13552v1">训练语言模型自主编排探索过程</a></div>
+  <div class="s">研究发现长链思维推理中模型会反复打磨已探索方向，而非开辟新路径，称为“探索收缩”。作者提出多智能体编排方案：由编排器显式决定探索方向，以维持持续探索。</div>
+  <div class="r">💡 揭示长CoT推理的探索瓶颈，多智能体编排思路对推理与Agent设计有参考价值。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.13385v1">循环语言模型扩展至700B：深度正则化与效率研究</a></div>
+  <div class="s">研究将循环机制扩展到700B参数的MoE语言模型（基于HySparse2架构），对自解码器22层块增加第二遍计算并微调智能体轨迹。对比三种循环方案与深度上采样，发现专家绑定循环效果最佳。</div>
+  <div class="r">💡 大模型架构扩展新思路，循环机制在超大规模MoE上的首次验证，对模型效率研究有参考价值。</div>
+</div>
+
+
+<h2>Agent <span class="meta">(2)</span></h2>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.13684v1">AmphionLive：开源全双工语音交互Agent</a></div>
+  <div class="s">AmphionLive 开源了全双工语音交互 Agent，包含数据、模型和实时运行框架。它采用快速常驻语音前端加异步后端 LLM Agent 的架构，支持对话与工具调用，用户可随时打断或引导任务。配套 EmiliaDuplex 数据集含 5.58 万小时多语种双通道对话。</div>
+  <div class="r">💡 开源全双工语音Agent含数据模型与运行框架，可落地参考</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.13448v1">OfficeRL：用可验证任务合成训练办公编辑智能体</a></div>
+  <div class="s">针对文档、表格、演示的精确编辑任务，提出 OfficeRL 方法，通过可验证的任务合成构建训练数据，用强化学习系统训练跨应用的办公编辑智能体，弥补此前仅聚焦单一应用任务的不足。</div>
+  <div class="r">💡 办公场景 Agent 训练新范式，对可落地 Agent 开发有参考价值。</div>
+</div>
+
+
+<h2>Skill与MCP <span class="meta">(1)</span></h2>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.13587v1">无参考验证的技能自进化：面向专业任务</a></div>
+  <div class="s">论文研究在成功标准定性、难以验证的专业任务中，技能进化能否不依赖外部验证器。作者将 SkillOpt 改造为 SkillOpt-GDP，用 LLM 批评轨迹、生成技能并验证更新，实现完全无参考的流水线。</div>
+  <div class="r">💡 探索无外部验证下的 Skill 自进化，对 Agent 技能积累有参考价值。</div>
+</div>
+
+
+<h2>开发赋能 <span class="meta">(3)</span></h2>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.13502v1">AI4Sci-Bench：面向AI Agent的端到端科研任务基准</a></div>
+  <div class="s">研究者联合10余所高校与国家实验室的科学家，构建了包含100个端到端分析任务的AI4Sci-Bench，覆盖生命科学、化学材料、临床健康、物理、数学与神经科学等领域，任务结果可与真实基准比对验证。</div>
+  <div class="r">💡 为Agent提供可验证的科研级评测，关注Agent落地能力者值得一看。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.13437v1">AgentBlackBox：用反事实世界模型调试与修复语言Agent</a></div>
+  <div class="s">AgentBlackBox 将失败执行转化为可回放验证的反事实监督，诊断失败原因并提出可执行修复方案，通过从合适重启点回放验证。这些分支训练反事实Agent世界模型（CAWM）预测结果与修复后轨迹，在 2WikiMultiHopQA、DBBench、OSBench 上取得阈值分组平均精度 .733/.574/.554。</div>
+  <div class="r">💡 为Agent失败调试与自动修复提供可落地方法，直接助力开发提效。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://openai.com/index/vulnerability-response-with-ai">OpenAI 用 Codex 协同应对关键漏洞</a></div>
+  <div class="s">OpenAI 介绍如何用 Codex 协调漏洞响应：跨软件产品评估风险，并在补丁发布前测试防御方案。展示了代码模型在安全运维场景的落地用法。</div>
+  <div class="r">💡 展示 Codex 在安全漏洞响应中的实际用法，对开发提效有参考价值。</div>
+</div>
+
+
+<footer>由 ai-digest 自动生成</footer>
+</body></html>
