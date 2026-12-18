@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 2026-12-18 23:30</title>
+<style>
+body{max-width:760px;margin:0 auto;padding:16px;font-family:-apple-system,"PingFang SC",sans-serif;color:#222;line-height:1.7}
+h1{font-size:1.4rem;border-bottom:2px solid #4a7dff;padding-bottom:8px}
+h2{font-size:1.1rem;color:#4a7dff;margin-top:28px}
+.item{margin:14px 0;padding:12px;border-radius:10px;background:#f7f8fa}
+.item .t{font-weight:600}.item .t a{color:#222;text-decoration:none}
+.item .s{font-size:.92rem;color:#555;margin-top:4px}.item .r{font-size:.85rem;color:#4a7dff;margin-top:4px}
+.meta{color:#999;font-size:.85rem}.badge{display:inline-block;background:#4a7dff;color:#fff;border-radius:6px;padding:1px 8px;font-size:.75rem;margin-right:6px}
+footer{margin-top:32px;color:#bbb;font-size:.8rem;text-align:center}
+</style></head><body>
+<h1>📡 AI 日报 2026-12-18 23:30</h1>
+<p class="meta">12-16 23:30 ~ 12-18 23:30 ｜ 共 8 条 ｜ <a href="index.html">历史日报</a></p>
+
+<h2>大模型 <span class="meta">(3)</span></h2>
+
+<div class="item">
+  <div class="t"><span class="badge">精选</span><a href="https://openai.com/index/introducing-gpt-live-1-2/">GPT-Live 1.2 发布：支持全双工视频交互</a></div>
+  <div class="s">GPT-Live 1.2 上线，新增全双工视频能力，可在实时视频流中双向连续交互，而非传统的轮流问答。该版本面向实时多模态场景，具体开放范围与定价待官方说明。</div>
+  <div class="r">💡 实时全双工视频是交互式多模态的重要进展，值得关注。</div>
+</div>
+
+<div class="item">
+  <div class="t"><span class="badge">精选</span><a href="https://openai.com/index/introducing-gpt-live-1-2">OpenAI 发布 GPT-Live-1.2，支持全双工视频</a></div>
+  <div class="s">OpenAI 推出 GPT-Live-1.2，将全双工视频能力引入 ChatGPT 与 OpenAI API。模型可在实时聆听并回应用户的同时，看到用户分享的画面内容。</div>
+  <div class="r">💡 OpenAI 官方新版本，实时视频交互能力落地到 API，值得关注。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://mistral.ai/news/mistral-5/">Mistral 发布 5 Nano 与 Flash 两款新模型</a></div>
+  <div class="s">Mistral 推出 5 Nano 与 Flash 两款新模型，延续其轻量高效路线，面向低延迟与低成本场景。具体参数与基准成绩待官方细节确认。</div>
+  <div class="r">💡 Mistral 官方新模型发布，属大模型板块核心动态，值得跟进能力与定价。</div>
+</div>
+
+
+<h2>Agent <span class="meta">(3)</span></h2>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.29384v1">LLM Agent 框架中的自诱导活锁问题</a></div>
+  <div class="s">文章分析编码 Agent 的 harness 在压缩上下文时，可能反复丢弃模型刚读过的文件，导致模型陷入“读文件—被压缩—再读”的循环。作者用脚本替代模型复现该现象，并指出摘要中已完成步骤列表过长会加剧这一问题。</div>
+  <div class="r">💡 揭示 Agent 上下文压缩的隐蔽失效模式，对构建编码 Agent 有直接参考价值。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.29306v1">PluribusBench：AI Agent 能否在多边谈判中代表你的利益？</a></div>
+  <div class="s">新基准 PluribusBench 构建六个共识达成环境，让最多 20 个偏好各异的 Agent 实时谈判，覆盖 3600 局、六款模型。结果显示现有模型在代表用户利益方面表现不佳，即使被要求最大化收益也未必奏效。</div>
+  <div class="r">💡 多智能体谈判评测新基准，揭示 Agent 代表用户利益的能力短板，对 Agent 落地有参考价值。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://github.com/langgenius/dify">Dify：一站式 Agent 工作流与 RAG 协作平台</a></div>
+  <div class="s">Dify 是 langgenius 开源的 Agent 工作流与 RAG 平台，支持丰富的模型与工具接入，可在同一协作空间中搭建应用。支持云端、VPC 与自托管部署，便于团队从原型平滑过渡到生产环境。</div>
+  <div class="r">💡 Agent 框架核心项目，自托管与生产落地能力对开发者有直接价值。</div>
+</div>
+
+
+<h2>开发赋能 <span class="meta">(1)</span></h2>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.29253v1">CodeVerifier：为演化中的代码状态提供生成式验证</a></div>
+  <div class="s">论文提出 CodeVerifier，用生成式验证为代码生成过程中的中间状态（完整程序、进行中的编辑、仓库补丁）提供早期反馈，解决测试前缀区分度不足、深层测试延迟高、中间编辑无入口等问题，并可作为强化学习的奖励信号。</div>
+  <div class="r">💡 面向代码生成与 RL 奖励的验证方法，对开发赋能与评测方向有直接参考价值。</div>
+</div>
+
+
+<h2>Skill与MCP <span class="meta">(1)</span></h2>
+
+<div class="item">
+  <div class="t"><a href="https://github.com/0x4m4/hexstrike-ai">HexStrike AI：让 AI Agent 自主调用 150+ 安全工具的 MCP 服务器</a></div>
+  <div class="s">HexStrike AI 是一个开源 MCP 服务器，让 Claude、GPT、Copilot 等 AI Agent 自主调用 150 多个网络安全工具，用于自动化渗透测试、漏洞发现与漏洞赏金流程。它把 LLM 与真实攻防能力打通，是 MCP 生态中少见的垂直领域落地案例。</div>
+  <div class="r">💡 MCP 生态中少见的垂直安全落地项目，展示 Agent 调用真实工具的完整玩法。</div>
+</div>
+
+
+<footer>由 ai-digest 自动生成</footer>
+</body></html>
