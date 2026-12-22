@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 2026-12-22 23:30</title>
+<style>
+body{max-width:760px;margin:0 auto;padding:16px;font-family:-apple-system,"PingFang SC",sans-serif;color:#222;line-height:1.7}
+h1{font-size:1.4rem;border-bottom:2px solid #4a7dff;padding-bottom:8px}
+h2{font-size:1.1rem;color:#4a7dff;margin-top:28px}
+.item{margin:14px 0;padding:12px;border-radius:10px;background:#f7f8fa}
+.item .t{font-weight:600}.item .t a{color:#222;text-decoration:none}
+.item .s{font-size:.92rem;color:#555;margin-top:4px}.item .r{font-size:.85rem;color:#4a7dff;margin-top:4px}
+.meta{color:#999;font-size:.85rem}.badge{display:inline-block;background:#4a7dff;color:#fff;border-radius:6px;padding:1px 8px;font-size:.75rem;margin-right:6px}
+footer{margin-top:32px;color:#bbb;font-size:.8rem;text-align:center}
+</style></head><body>
+<h1>📡 AI 日报 2026-12-22 23:30</h1>
+<p class="meta">12-21 23:30 ~ 12-22 23:30 ｜ 共 13 条 ｜ <a href="index.html">历史日报</a></p>
+
+<h2>大模型 <span class="meta">(5)</span></h2>
+
+<div class="item">
+  <div class="t"><span class="badge">精选</span><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic 发布 Opus 5.6 与 Sonnet 5.6</a></div>
+  <div class="s">Anthropic 推出 Claude Opus 5.6 与 Sonnet 5.6 两个新版本模型，属于官方模型更新。具体能力与价格细节待原文确认。</div>
+  <div class="r">💡 Anthropic 官方模型版本更新，直接影响开发与 Agent 选型。</div>
+</div>
+
+<div class="item">
+  <div class="t"><span class="badge">精选</span><a href="https://openai.com/index/introducing-gpt-6-2-cyber">OpenAI 发布 GPT-6.2 Cyber 网络安全专用模型</a></div>
+  <div class="s">OpenAI 推出 GPT-6.2 Cyber，面向漏洞研究与二进制逆向工程，可通过 Daybreak Red 提前访问。同期还发布了 Daybreak 中的网络安全关键模型。</div>
+  <div class="r">💡 OpenAI 官方新模型发布，聚焦安全与逆向工程，属大模型能力更新。</div>
+</div>
+
+<div class="item">
+  <div class="t"><span class="badge">精选</span><a href="https://arxiv.org/abs/2612.35428v1">Intellect-4：284B 开源 MoE 模型，专攻长时程 Agent 任务</a></div>
+  <div class="s">Prime Intellect 发布 INTELLECT-4，基于 DeepSeek-V4-Flash-Base 后训练得到的 284B 参数 MoE 模型，在统一技术栈上完成数据生成、SFT、异步 RL（456 张 B200 训练 9.5 天）与评测。模型权重及 prime-rl、verifiers、prime-agent 核心栈均已开源。</div>
+  <div class="r">💡 开源 284B MoE 专攻长时程 Agent，权重与 RL 训练栈全开源，可落地参考。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://www.kimi.ai/blog/kimi-k3-2-flash">Kimi K3.2 Flash 发布</a></div>
+  <div class="s">月之暗面推出 Kimi K3.2 Flash 模型，属于 K 系列的新版本。目前公开信息有限，具体能力与定价待官方进一步披露。</div>
+  <div class="r">💡 国产大模型新版本发布，值得关注其能力与定价变化。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://twitter.com/littmath/status/2135122318204526837">Opus 5.6 被指拦截数论与代数几何研究请求</a></div>
+  <div class="s">有用户反映 Claude Opus 5.6 会拒绝数论与代数几何方向的研究类请求，疑似触发了模型的安全策略限制。该现象引发对模型过度拒答、影响学术与开发场景可用性的讨论。</div>
+  <div class="r">💡 涉及 Anthropic 旗舰模型的能力边界与拒答策略，影响科研与开发可用性。</div>
+</div>
+
+
+<h2>开发赋能 <span class="meta">(4)</span></h2>
+
+<div class="item">
+  <div class="t"><a href="https://github.com/day50-dev/unrefuse">Pi：遇拒绝自动切换模型的 Claude Code/OpenCode 插件</a></div>
+  <div class="s">Show HN 上开源了一款名为 Pi 的插件，可同时用于 Claude Code 和 OpenCode。当模型触发拒绝响应时，插件会自动切换到其他模型继续执行任务，减少中断。</div>
+  <div class="r">💡 解决编码 Agent 被拒后中断的痛点，可直接落地提效。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.35297v1">CloudOpsBench：评测 AI Agent 的真实云运维能力</a></div>
+  <div class="s">研究者发布 CloudOpsBench，包含 45 个云运维任务（下线项目、权限加固、服务迁移、故障修复等），在 AWS 高保真模拟环境中按最终状态、操作安全性与成本自动评分。测试十个模型与六种 Agent 框架后，结论是当前最强 Agent 仍无法胜任 DevOps 工程师。</div>
+  <div class="r">💡 首个面向云运维的 Agent 基准，与 SWE-bench 互补，揭示 Agent 落地 DevOps 的能力缺口。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.35219v1">企业Agent评测的测试Oracle审计：EnterpriseOps-Gym 649项任务核查</a></div>
+  <div class="s">作者对 EnterpriseOps-Gym 全部 649 个公开任务做机械筛查与人工执行复核，发现断言自相矛盾、检查接受重复记录、期望值无法由现有工具产出等问题；475 个保留任务中，工人借助断言名与通过反馈均可达成通过状态。</div>
+  <div class="r">💡 揭示主流Agent评测基准的Oracle缺陷，直接影响评测分数可信度与选型判断。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://github.com/kalil0321/reverse-api-engineer">reverse-api-engineer：把任意网站逆向成带类型的 API 客户端</a></div>
+  <div class="s">开源项目 reverse-api-engineer 可将任意网站逆向为带类型定义的 API 客户端，并支持 Claude Code、Codex、Cursor、OpenCode 等编码代理直接调用。适合老项目改造与接口自动化场景。</div>
+  <div class="r">💡 可直接用于老项目改造与接口逆向，兼容主流编码代理，落地性强。</div>
+</div>
+
+
+<h2>Agent <span class="meta">(3)</span></h2>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.35337v1">Agent 工作流中的验证循环：何时有益、何时有害、该放在哪里</a></div>
+  <div class="s">文章分析 verifier 门控循环在 Agent 工作流中的双面性：既能修复错误，也可能破坏原本正确的结果。作者给出在二值正确性假设下，局部无害循环能保持整体准确率的条件，并指出链式结构只需局部检查，而一般 DAG 需对每种父节点正确性配置都无害。</div>
+  <div class="r">💡 为 Agent 工作流中验证环节的设计与放置提供理论依据，对搭建可靠 Agent 有直接参考价值。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://github.com/microsoft/agent-governance-toolkit">微软开源 Agent 治理工具包：策略执行与沙箱隔离</a></div>
+  <div class="s">微软开源 Agent Governance Toolkit，为自主 AI Agent 提供策略执行、零信任身份、执行沙箱与可靠性工程能力，覆盖 OWASP Agentic Top 10 全部十项风险。</div>
+  <div class="r">💡 Agent 落地必备的安全治理基础设施，微软官方开源，覆盖 OWASP 全部风险项。</div>
+</div>
+
+<div class="item">
+  <div class="t"><a href="https://arxiv.org/abs/2612.35488v1">LLM Agent 从零造出超越商业 EDA 工具的芯片布局布线算法</a></div>
+  <div class="s">研究显示，仅凭 PPA 与验证反馈，GPT-6.3-Astra 从零编写 C++ 布局布线工具，在七个 RISC-V 设计上超越 OpenROAD 与主流商业流程，首次证明 LLM Agent 可自主实现 EDA 核心算法。</div>
+  <div class="r">💡 Agent 自主从零实现复杂工程算法并超越商业工具，是长任务代码生成的重要里程碑。</div>
+</div>
+
+
+<h2>Skill与MCP <span class="meta">(1)</span></h2>
+
+<div class="item">
+  <div class="t"><a href="https://github.com/K-Dense-AI/scientific-agent-skills">K-Dense-AI 开源科研 Agent Skills 库，含 177 个技能</a></div>
+  <div class="s">K-Dense-AI 发布面向科研的 Agent Skills 库，提供 177 个经验证的即用技能，覆盖生物、化学、医学与药物发现，并接入 100+ 科学数据库。兼容 Cursor、Claude Code、Codex 及开放 Agent Skills 标准。</div>
+  <div class="r">💡 Agent Skills 生态新增科研垂直方向，可直接接入 Claude Code/Cursor 使用。</div>
+</div>
+
+
+<footer>由 ai-digest 自动生成</footer>
+</body></html>
